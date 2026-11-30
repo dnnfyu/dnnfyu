@@ -20,7 +20,6 @@
 - 🎬 Belajar editing video dan produksi konten
 - 🎮 Belajar bikin game di **Unity**
 - 🧱 Sesekali eksperimen bikin dunia game di **Roblox Studio**
-- 🎌 Pecinta anime dan estetika ala Jepang
 - 🔥 Lagi fokus: bikin karya multimedia yang beneran jadi dan bisa dibagikan
 
 ## ⚡ Tools
