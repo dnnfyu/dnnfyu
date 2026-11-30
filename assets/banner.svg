@@ -28,12 +28,6 @@
 <circle cx='930' cy='125' r='180' fill='url(#halo)'/>
 <circle cx='930' cy='125' r='74' fill='url(#moon)'/>
 <path d='M0 320 L0 252 Q150 215 300 245 T600 240 T900 252 T1200 232 L1200 320 Z' fill='#05070f'/>
-<g fill='#05070f'>
-<path d='M822 96 Q930 120 1038 96 L1033 112 Q930 136 827 112 Z'/>
-<rect x='852' y='140' width='156' height='9'/>
-<rect x='868' y='112' width='14' height='145'/>
-<rect x='978' y='112' width='14' height='145'/>
-</g>
 <g>
 <g><animateTransform attributeName='transform' type='translate' values='120,335;160,-10' dur='6s' begin='-1s' repeatCount='indefinite'/><circle r='2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='6s' begin='-1s' repeatCount='indefinite'/></circle></g>
 <g><animateTransform attributeName='transform' type='translate' values='250,335;290,-10' dur='8s' begin='-4s' repeatCount='indefinite'/><circle r='1.5' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='8s' begin='-4s' repeatCount='indefinite'/></circle></g>
@@ -41,14 +35,27 @@
 <g><animateTransform attributeName='transform' type='translate' values='520,335;560,-10' dur='9s' begin='-6s' repeatCount='indefinite'/><circle r='1.5' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='9s' begin='-6s' repeatCount='indefinite'/></circle></g>
 <g><animateTransform attributeName='transform' type='translate' values='650,335;690,-10' dur='6.5s' begin='-3s' repeatCount='indefinite'/><circle r='2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='6.5s' begin='-3s' repeatCount='indefinite'/></circle></g>
 <g><animateTransform attributeName='transform' type='translate' values='770,335;810,-10' dur='8.5s' begin='-5s' repeatCount='indefinite'/><circle r='1.8' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='8.5s' begin='-5s' repeatCount='indefinite'/></circle></g>
-<g><animateTransform attributeName='transform' type='translate' values='880,335;920,-10' dur='7.5s' begin='-1.5s' repeatCount='indefinite'/><circle r='2.2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='7.5s' begin='-1.5s' repeatCount='indefinite'/></circle></g>
 <g><animateTransform attributeName='transform' type='translate' values='1010,335;1050,-10' dur='9s' begin='-7s' repeatCount='indefinite'/><circle r='1.5' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='9s' begin='-7s' repeatCount='indefinite'/></circle></g>
 <g><animateTransform attributeName='transform' type='translate' values='1100,335;1140,-10' dur='6s' begin='-2.5s' repeatCount='indefinite'/><circle r='2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='6s' begin='-2.5s' repeatCount='indefinite'/></circle></g>
 <g><animateTransform attributeName='transform' type='translate' values='190,335;230,-10' dur='10s' begin='-8s' repeatCount='indefinite'/><circle r='1.2' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='10s' begin='-8s' repeatCount='indefinite'/></circle></g>
 <g><animateTransform attributeName='transform' type='translate' values='450,335;490,-10' dur='7s' begin='-5.5s' repeatCount='indefinite'/><circle r='1.6' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='7s' begin='-5.5s' repeatCount='indefinite'/></circle></g>
-<g><animateTransform attributeName='transform' type='translate' values='700,335;740,-10' dur='8s' begin='-0.5s' repeatCount='indefinite'/><circle r='1.4' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='8s' begin='-0.5s' repeatCount='indefinite'/></circle></g>
-<g><animateTransform attributeName='transform' type='translate' values='960,335;1000,-10' dur='6.8s' begin='-4.2s' repeatCount='indefinite'/><circle r='2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='6.8s' begin='-4.2s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='870,335;910,-10' dur='7.5s' begin='-1.5s' repeatCount='indefinite'/><circle r='2.2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='7.5s' begin='-1.5s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='1000,335;1040,-10' dur='6.8s' begin='-4.2s' repeatCount='indefinite'/><circle r='2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='6.8s' begin='-4.2s' repeatCount='indefinite'/></circle></g>
 <g><animateTransform attributeName='transform' type='translate' values='1160,335;1190,-10' dur='9.5s' begin='-6.5s' repeatCount='indefinite'/><circle r='1.5' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='9.5s' begin='-6.5s' repeatCount='indefinite'/></circle></g>
+</g>
+<g>
+<path fill='#ef4444' d='M920 142 Q955 130 992 148 Q1004 152 1014 146 Q1000 164 976 158 Q950 150 930 154 Z'><animate attributeName='d' dur='2.2s' repeatCount='indefinite' values='M920 142 Q955 130 992 148 Q1004 152 1014 146 Q1000 164 976 158 Q950 150 930 154 Z;M920 142 Q955 136 990 142 Q1004 144 1016 152 Q1000 168 974 160 Q950 154 930 154 Z;M920 142 Q955 130 992 148 Q1004 152 1014 146 Q1000 164 976 158 Q950 150 930 154 Z'/></path>
+<g fill='#05070f'>
+<rect x='925' y='136' width='10' height='10'/>
+<circle cx='930' cy='128' r='13'/>
+<path d='M916 132 L908 120 L918 122 L914 108 L924 116 L926 100 L932 114 L940 102 L941 116 L952 110 L945 124 L944 132 Z'/>
+<path d='M918 140 L906 148 L902 190 L898 218 L930 210 L962 218 Q995 218 1018 238 Q990 232 960 232 L956 200 L954 148 L942 140 Z'/>
+<path d='M906 150 L896 192 L905 195 L913 156 Z'/>
+<path d='M954 150 L964 192 L955 195 L947 156 Z'/>
+<path d='M912 214 L928 214 L924 252 L906 252 Z'/>
+<path d='M934 214 L950 214 L958 252 L940 252 Z'/>
+</g>
+<path d='M906 198 L882 238' stroke='#05070f' stroke-width='4' stroke-linecap='round'/>
 </g>
 <g font-family='Segoe UI, Helvetica, Arial, sans-serif'>
 <text x='70' y='150' font-size='64' font-weight='800' fill='url(#name)' filter='url(#glow)' opacity='0'>Muhammad Dandi<animate attributeName='opacity' from='0' to='1' dur='1.2s' fill='freeze'/></text>
