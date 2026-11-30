@@ -1,9 +1,9 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Muhammad%20Dandi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=3D%20Animation%20%E2%80%A2%20Game%20Dev%20%E2%80%A2%20Creative%20Coding&descSize=18&descAlignY=60" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Muhammad%20Dandi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multimedia%20%E2%80%A2%20Game%20Dev%20%E2%80%A2%20Creative%20Coding&descSize=18&descAlignY=60" width="100%" alt="header" />
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hi%2C+aku+Dandi+%F0%9F%91%8B;Mahasiswa+yang+suka+bikin+animasi+3D;Belajar+Game+Development+dengan+Unity;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hi%2C+aku+Dandi+%F0%9F%91%8B;Mahasiswa+Multimedia;Suka+bikin+konten+3D%2C+video%2C+dan+game;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=dnnfyu&label=Profile%20views&color=a855f7&style=for-the-badge" alt="profile views" />
 <img src="https://img.shields.io/github/followers/dnnfyu?style=for-the-badge&logo=github&color=ec4899" alt="followers" />
@@ -14,11 +14,12 @@
 
 ## 👋 Tentang Aku
 
-- 🎓 Mahasiswa yang lagi dalam perjalanan belajar animasi 3D dan pengembangan game
-- 🎬 Suka bikin animasi karakter dan scene 3D di **Blender**
+- 🎓 Mahasiswa **Multimedia** yang lagi belajar bikin konten digital yang menarik
+- 🧊 Eksplorasi desain dan visual 3D di **Blender**
+- 🎬 Belajar editing video dan produksi konten
 - 🎮 Belajar OOP dan game dev lewat **Unity (C#)**
 - 🧱 Sesekali eksperimen bikin dunia game di **Roblox Studio**
-- 🌱 Lagi fokus: rigging, animasi, dan bikin game kecil yang beneran jalan
+- 🌱 Lagi fokus: bikin karya multimedia yang beneran jadi dan bisa dibagikan
 
 ## 🛠️ Tech & Tools
 
