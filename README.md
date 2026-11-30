@@ -1,12 +1,12 @@
-<!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7eb6,50:c084fc,100:7c83fd&height=220&section=header&text=Muhammad%20Dandi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%F0%9F%8C%B8%20Multimedia%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%203D%20%E2%80%A2%20Game%20%F0%9F%8C%B8&descSize=18&descAlignY=60" width="100%" alt="header" />
+<!-- Banner -->
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Banner Muhammad Dandi" /></p>
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF7EB6&center=true&vCenter=true&width=600&lines=Konnichiwa%2C+aku+Dandi+%F0%9F%8C%B8;Mahasiswa+Multimedia+%E2%9C%A8;Web+Developer+%26+Content+Creator;Suka+bikin+konten+3D%2C+video%2C+dan+game;%E3%81%8C%E3%82%93%E3%81%B0%E3%82%8A%E3%81%BE%E3%81%99+%F0%9F%92%AA" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF7EB6&center=true&vCenter=true&width=640&lines=Halo%2C+aku+Dandi+%F0%9F%8C%B8;Mahasiswa+Multimedia+%E2%9C%A8;Web+Developer+dan+Pembuat+Konten;Suka+bikin+konten+3D%2C+video%2C+dan+game;Terus+belajar%2C+terus+berkarya+%F0%9F%92%AA" alt="Typing SVG" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=dnnfyu&label=Profile%20views&color=c084fc&style=for-the-badge" alt="profile views" />
-<img src="https://img.shields.io/github/followers/dnnfyu?style=for-the-badge&logo=github&color=ff7eb6" alt="followers" />
+<img src="https://komarev.com/ghpvc/?username=dnnfyu&label=Dilihat&color=c084fc&style=for-the-badge" alt="profile views" />
+<img src="https://img.shields.io/github/followers/dnnfyu?style=for-the-badge&logo=github&color=ff7eb6&label=Pengikut" alt="followers" />
 
 </div>
 
@@ -37,7 +37,7 @@
 
 </div>
 
-## 📊 GitHub Stats
+## 📊 Statistik GitHub
 
 <div align="center">
 
@@ -65,7 +65,7 @@
 <a href="mailto:EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 -->
 
-<p>(◕‿◕✿) terima kasih sudah mampir~</p>
+<p>(◕‿◕✿) makasih sudah mampir~</p>
 
 </div>
 
