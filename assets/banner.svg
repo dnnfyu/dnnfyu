@@ -1,53 +1,59 @@
 <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 320' width='1200' height='320'>
 <defs>
-<linearGradient id='bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#120a2a'/><stop offset='0.55' stop-color='#4a2370'/><stop offset='1' stop-color='#d95f9e'/></linearGradient>
-<radialGradient id='moon'><stop offset='0' stop-color='#fff6fa'/><stop offset='1' stop-color='#ffc0dc'/></radialGradient>
-<radialGradient id='halo'><stop offset='0' stop-color='#ff9ecd' stop-opacity='0.55'/><stop offset='1' stop-color='#ff9ecd' stop-opacity='0'/></radialGradient>
-<linearGradient id='name' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#ffb3d9'/></linearGradient>
-<linearGradient id='line' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#ff7eb6'/><stop offset='1' stop-color='#c084fc' stop-opacity='0'/></linearGradient>
-<filter id='glow' x='-20%' y='-40%' width='140%' height='180%'><feGaussianBlur stdDeviation='4' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter>
-<path id='petal' d='M0 0 C6 -6 14 -2 12 6 C10 12 2 12 0 6 C-2 12 -10 12 -12 6 C-14 -2 -6 -6 0 0 Z' fill='#ffb7d5'/>
+<linearGradient id='bg' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#05070f'/><stop offset='0.55' stop-color='#101a3d'/><stop offset='1' stop-color='#8b1a2b'/></linearGradient>
+<radialGradient id='moon'><stop offset='0' stop-color='#ffd9c9'/><stop offset='1' stop-color='#ff4d4d'/></radialGradient>
+<radialGradient id='halo'><stop offset='0' stop-color='#ff3b3b' stop-opacity='0.6'/><stop offset='1' stop-color='#ff3b3b' stop-opacity='0'/></radialGradient>
+<linearGradient id='name' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#bcd7ff'/></linearGradient>
+<linearGradient id='line' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#ef4444'/><stop offset='0.6' stop-color='#38bdf8'/><stop offset='1' stop-color='#38bdf8' stop-opacity='0'/></linearGradient>
+<filter id='glow' x='-20%' y='-40%' width='140%' height='180%'><feGaussianBlur in='SourceAlpha' stdDeviation='5' result='b'/><feFlood flood-color='#ef4444' flood-opacity='0.85'/><feComposite in2='b' operator='in' result='g'/><feMerge><feMergeNode in='g'/><feMergeNode in='SourceGraphic'/></feMerge></filter>
 </defs>
 <rect width='1200' height='320' fill='url(#bg)'/>
 <g fill='#ffffff'>
-<circle cx='120' cy='40' r='1.6'><animate attributeName='opacity' values='0.2;1;0.2' dur='3s' repeatCount='indefinite'/></circle>
-<circle cx='260' cy='70' r='1.2'><animate attributeName='opacity' values='1;0.2;1' dur='2.5s' repeatCount='indefinite'/></circle>
-<circle cx='410' cy='30' r='1.8'><animate attributeName='opacity' values='0.3;1;0.3' dur='3.5s' repeatCount='indefinite'/></circle>
-<circle cx='560' cy='60' r='1.3'><animate attributeName='opacity' values='1;0.2;1' dur='2.8s' repeatCount='indefinite'/></circle>
-<circle cx='700' cy='35' r='1.7'><animate attributeName='opacity' values='0.2;1;0.2' dur='4s' repeatCount='indefinite'/></circle>
-<circle cx='780' cy='85' r='1.2'><animate attributeName='opacity' values='1;0.3;1' dur='3.2s' repeatCount='indefinite'/></circle>
-<circle cx='1080' cy='45' r='1.6'><animate attributeName='opacity' values='0.2;1;0.2' dur='2.6s' repeatCount='indefinite'/></circle>
-<circle cx='1150' cy='110' r='1.2'><animate attributeName='opacity' values='1;0.2;1' dur='3.8s' repeatCount='indefinite'/></circle>
-<circle cx='60' cy='120' r='1.2'><animate attributeName='opacity' values='0.3;1;0.3' dur='3.1s' repeatCount='indefinite'/></circle>
-<circle cx='640' cy='110' r='1.1'><animate attributeName='opacity' values='1;0.2;1' dur='2.9s' repeatCount='indefinite'/></circle>
+<circle cx='120' cy='40' r='1.4'><animate attributeName='opacity' values='0.2;1;0.2' dur='3s' repeatCount='indefinite'/></circle>
+<circle cx='300' cy='70' r='1.2'><animate attributeName='opacity' values='1;0.2;1' dur='2.5s' repeatCount='indefinite'/></circle>
+<circle cx='470' cy='30' r='1.6'><animate attributeName='opacity' values='0.3;1;0.3' dur='3.5s' repeatCount='indefinite'/></circle>
+<circle cx='640' cy='55' r='1.2'><animate attributeName='opacity' values='1;0.2;1' dur='2.8s' repeatCount='indefinite'/></circle>
+<circle cx='740' cy='30' r='1.5'><animate attributeName='opacity' values='0.2;1;0.2' dur='4s' repeatCount='indefinite'/></circle>
+<circle cx='1100' cy='45' r='1.5'><animate attributeName='opacity' values='0.2;1;0.2' dur='2.6s' repeatCount='indefinite'/></circle>
+<circle cx='1160' cy='115' r='1.2'><animate attributeName='opacity' values='1;0.2;1' dur='3.8s' repeatCount='indefinite'/></circle>
+<circle cx='60' cy='110' r='1.2'><animate attributeName='opacity' values='0.3;1;0.3' dur='3.1s' repeatCount='indefinite'/></circle>
 </g>
-<circle cx='930' cy='125' r='175' fill='url(#halo)'/>
-<circle cx='930' cy='125' r='72' fill='url(#moon)'/>
-<path d='M0 320 L0 252 Q150 215 300 245 T600 240 T900 252 T1200 232 L1200 320 Z' fill='#1a0b2e'/>
-<g fill='#1a0b2e'>
+<g stroke='#ffffff' stroke-opacity='0.07' stroke-width='2'>
+<line x1='-20' y1='40' x2='520' y2='-20'/>
+<line x1='-20' y1='110' x2='620' y2='20'/>
+<line x1='-20' y1='190' x2='560' y2='110'/>
+<line x1='-20' y1='270' x2='480' y2='200'/>
+<line x1='700' y1='-10' x2='1220' y2='60'/>
+</g>
+<circle cx='930' cy='125' r='180' fill='url(#halo)'/>
+<circle cx='930' cy='125' r='74' fill='url(#moon)'/>
+<path d='M0 320 L0 252 Q150 215 300 245 T600 240 T900 252 T1200 232 L1200 320 Z' fill='#05070f'/>
+<g fill='#05070f'>
 <path d='M822 96 Q930 120 1038 96 L1033 112 Q930 136 827 112 Z'/>
 <rect x='852' y='140' width='156' height='9'/>
 <rect x='868' y='112' width='14' height='145'/>
 <rect x='978' y='112' width='14' height='145'/>
 </g>
 <g>
-<g><animateTransform attributeName='transform' type='translate' values='80,-20;180,340' dur='9s' begin='-3s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;360' dur='5s' repeatCount='indefinite'/><use href='#petal'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='230,-20;330,340' dur='10s' begin='-4s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;-360' dur='6s' repeatCount='indefinite'/><use href='#petal' transform='scale(1.2)'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='380,-20;470,340' dur='8s' begin='-1s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;360' dur='4.5s' repeatCount='indefinite'/><use href='#petal' transform='scale(0.9)'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='520,-20;630,340' dur='11s' begin='-6s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;-360' dur='5.5s' repeatCount='indefinite'/><use href='#petal' transform='scale(1.1)'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='660,-20;750,340' dur='9s' begin='-2s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;360' dur='6s' repeatCount='indefinite'/><use href='#petal'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='760,-20;860,340' dur='12s' begin='-8s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;-360' dur='5s' repeatCount='indefinite'/><use href='#petal' transform='scale(1.3)'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='880,-20;980,340' dur='8.5s' begin='-5s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;360' dur='4s' repeatCount='indefinite'/><use href='#petal' transform='scale(0.9)'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='1000,-20;1090,340' dur='10.5s' begin='-3s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;-360' dur='6.5s' repeatCount='indefinite'/><use href='#petal' transform='scale(1.1)'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='1100,-20;1190,340' dur='9.5s' begin='-7s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;360' dur='5s' repeatCount='indefinite'/><use href='#petal'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='300,-20;400,340' dur='13s' begin='-9s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;360' dur='7s' repeatCount='indefinite'/><use href='#petal' transform='scale(0.8)'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='600,-20;690,340' dur='7.5s' begin='-0.5s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;-360' dur='4s' repeatCount='indefinite'/><use href='#petal' transform='scale(0.9)'/></g></g>
-<g><animateTransform attributeName='transform' type='translate' values='960,-20;1050,340' dur='11.5s' begin='-10s' repeatCount='indefinite'/><g><animateTransform attributeName='transform' type='rotate' values='0;360' dur='5.5s' repeatCount='indefinite'/><use href='#petal' transform='scale(1.3)'/></g></g>
+<g><animateTransform attributeName='transform' type='translate' values='120,335;160,-10' dur='6s' begin='-1s' repeatCount='indefinite'/><circle r='2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='6s' begin='-1s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='250,335;290,-10' dur='8s' begin='-4s' repeatCount='indefinite'/><circle r='1.5' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='8s' begin='-4s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='380,335;420,-10' dur='7s' begin='-2s' repeatCount='indefinite'/><circle r='2.5' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='7s' begin='-2s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='520,335;560,-10' dur='9s' begin='-6s' repeatCount='indefinite'/><circle r='1.5' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='9s' begin='-6s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='650,335;690,-10' dur='6.5s' begin='-3s' repeatCount='indefinite'/><circle r='2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='6.5s' begin='-3s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='770,335;810,-10' dur='8.5s' begin='-5s' repeatCount='indefinite'/><circle r='1.8' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='8.5s' begin='-5s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='880,335;920,-10' dur='7.5s' begin='-1.5s' repeatCount='indefinite'/><circle r='2.2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='7.5s' begin='-1.5s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='1010,335;1050,-10' dur='9s' begin='-7s' repeatCount='indefinite'/><circle r='1.5' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='9s' begin='-7s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='1100,335;1140,-10' dur='6s' begin='-2.5s' repeatCount='indefinite'/><circle r='2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='6s' begin='-2.5s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='190,335;230,-10' dur='10s' begin='-8s' repeatCount='indefinite'/><circle r='1.2' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='10s' begin='-8s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='450,335;490,-10' dur='7s' begin='-5.5s' repeatCount='indefinite'/><circle r='1.6' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='7s' begin='-5.5s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='700,335;740,-10' dur='8s' begin='-0.5s' repeatCount='indefinite'/><circle r='1.4' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='8s' begin='-0.5s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='960,335;1000,-10' dur='6.8s' begin='-4.2s' repeatCount='indefinite'/><circle r='2' fill='#ff7a3d'><animate attributeName='opacity' values='0;1;0' dur='6.8s' begin='-4.2s' repeatCount='indefinite'/></circle></g>
+<g><animateTransform attributeName='transform' type='translate' values='1160,335;1190,-10' dur='9.5s' begin='-6.5s' repeatCount='indefinite'/><circle r='1.5' fill='#ffb347'><animate attributeName='opacity' values='0;1;0' dur='9.5s' begin='-6.5s' repeatCount='indefinite'/></circle></g>
 </g>
 <g font-family='Segoe UI, Helvetica, Arial, sans-serif'>
 <text x='70' y='150' font-size='64' font-weight='800' fill='url(#name)' filter='url(#glow)' opacity='0'>Muhammad Dandi<animate attributeName='opacity' from='0' to='1' dur='1.2s' fill='freeze'/></text>
-<rect x='72' y='166' width='420' height='3' rx='1.5' fill='url(#line)'/>
-<text x='72' y='208' font-size='24' font-weight='600' fill='#ffd6ea' opacity='0'>Multimedia • Web Developer • 3D • Game<animate attributeName='opacity' from='0' to='1' dur='1.2s' begin='0.5s' fill='freeze'/></text>
-<text x='72' y='246' font-size='17' fill='#ffe4f1' opacity='0'>Mahasiswa Multimedia yang selalu belajar dan berkarya<animate attributeName='opacity' from='0' to='0.9' dur='1.2s' begin='1s' fill='freeze'/></text>
+<rect x='72' y='166' width='440' height='4' rx='2' fill='url(#line)'/>
+<text x='72' y='208' font-size='24' font-weight='700' fill='#f1f5f9' letter-spacing='1' opacity='0'>Multimedia • Web Developer • 3D • Game<animate attributeName='opacity' from='0' to='1' dur='1.2s' begin='0.5s' fill='freeze'/></text>
+<text x='72' y='246' font-size='17' fill='#cbd5e1' opacity='0'>Mahasiswa Multimedia yang selalu belajar dan berkarya<animate attributeName='opacity' from='0' to='0.95' dur='1.2s' begin='1s' fill='freeze'/></text>
 </g>
 </svg>

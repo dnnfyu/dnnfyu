@@ -3,16 +3,16 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF7EB6&center=true&vCenter=true&width=640&lines=Halo%2C+aku+Dandi+%F0%9F%8C%B8;Mahasiswa+Multimedia+%E2%9C%A8;Web+Developer+dan+Pembuat+Konten;Suka+bikin+konten+3D%2C+video%2C+dan+game;Terus+belajar%2C+terus+berkarya+%F0%9F%92%AA" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Halo%2C+aku+Dandi+%E2%9A%A1;Mahasiswa+Multimedia+%F0%9F%94%A5;Web+Developer+dan+Pembuat+Konten;Suka+bikin+konten+3D%2C+video%2C+dan+game;Terus+belajar%2C+terus+berkarya+%F0%9F%92%AA" alt="Typing SVG" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=dnnfyu&label=Dilihat&color=c084fc&style=for-the-badge" alt="profile views" />
-<img src="https://img.shields.io/github/followers/dnnfyu?style=for-the-badge&logo=github&color=ff7eb6&label=Pengikut" alt="followers" />
+<img src="https://komarev.com/ghpvc/?username=dnnfyu&label=Dilihat&color=38bdf8&style=for-the-badge" alt="profile views" />
+<img src="https://img.shields.io/github/followers/dnnfyu?style=for-the-badge&logo=github&color=ef4444&label=Pengikut" alt="followers" />
 
 </div>
 
-<p align="center">🌸 ・✧・🌸 ・✧・🌸 ・✧・🌸 ・✧・🌸</p>
+<p align="center">⚔️ ━━━━━ ⚡ ━━━━━ ⚔️</p>
 
-## 🎀 Tentang Aku
+## ⚔️ Tentang Aku
 
 - 🎓 Mahasiswa **Multimedia** yang lagi belajar bikin konten digital yang menarik
 - 🌐 **Web Developer**: bikin website yang rapi, responsif, dan enak dilihat
@@ -20,10 +20,10 @@
 - 🎬 Belajar editing video dan produksi konten
 - 🎮 Belajar bikin game di **Unity**
 - 🧱 Sesekali eksperimen bikin dunia game di **Roblox Studio**
-- 🌸 Pecinta anime dan estetika ala Jepang
-- 🌱 Lagi fokus: bikin karya multimedia yang beneran jadi dan bisa dibagikan
+- 🎌 Pecinta anime dan estetika ala Jepang
+- 🔥 Lagi fokus: bikin karya multimedia yang beneran jadi dan bisa dibagikan
 
-## ✨ Tools
+## ⚡ Tools
 
 <div align="center">
 
@@ -41,9 +41,9 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=dnnfyu&show_icons=true&hide_border=true&count_private=true&title_color=ff7eb6&icon_color=c084fc&text_color=ffe4f1&bg_color=1a1020" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=dnnfyu&show_icons=true&hide_border=true&count_private=true&title_color=ef4444&icon_color=38bdf8&text_color=e5e7eb&bg_color=0b1020" alt="stats" />
 
-<img src="https://streak-stats.demolab.com?user=dnnfyu&hide_border=true&background=1A1020&ring=FF7EB6&fire=FF9ECD&currStreakNum=FFE4F1&currStreakLabel=FF7EB6&sideNums=FFE4F1&sideLabels=C084FC&dates=C9B6D9" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=dnnfyu&hide_border=true&background=0B1020&ring=EF4444&fire=FF7A3D&currStreakNum=E5E7EB&currStreakLabel=EF4444&sideNums=E5E7EB&sideLabels=38BDF8&dates=94A3B8" alt="streak" />
 
 </div>
 
@@ -51,7 +51,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=dnnfyu&theme=radical&no-frame=true&row=1&column=7" alt="trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=dnnfyu&theme=onedark&no-frame=true&row=1&column=7" alt="trophies" />
 
 </div>
 
@@ -59,14 +59,14 @@
 
 <div align="center">
 
-<a href="https://github.com/dnnfyu"><img src="https://img.shields.io/badge/GitHub-dnnfyu-ff7eb6?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="https://github.com/dnnfyu"><img src="https://img.shields.io/badge/GitHub-dnnfyu-ef4444?style=for-the-badge&logo=github" alt="GitHub" /></a>
 <!-- Tambahkan link lain di sini, contoh:
 <a href="https://instagram.com/USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="mailto:EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 -->
 
-<p>(◕‿◕✿) makasih sudah mampir~</p>
+<p>Makasih sudah mampir 🔥</p>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7eb6,50:c084fc,100:7c83fd&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,50:7f1d1d,100:ef4444&height=120&section=footer" width="100%" alt="footer" />
