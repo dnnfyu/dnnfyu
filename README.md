@@ -1,9 +1,9 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Muhammad%20Dandi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multimedia%20%E2%80%A2%203D%20%E2%80%A2%20Video%20%E2%80%A2%20Game&descSize=18&descAlignY=60" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Muhammad%20Dandi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multimedia%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%203D%20%E2%80%A2%20Game&descSize=18&descAlignY=60" width="100%" alt="header" />
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hi%2C+aku+Dandi+%F0%9F%91%8B;Mahasiswa+Multimedia;Suka+bikin+konten+3D%2C+video%2C+dan+game;Always+learning%2C+always+creating+%E2%9C%A8" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hi%2C+aku+Dandi+%F0%9F%91%8B;Mahasiswa+Multimedia;Web+Developer+%26+Content+Creator;Suka+bikin+konten+3D%2C+video%2C+dan+game;Always+learning%2C+always+creating+%E2%9C%A8" alt="Typing SVG" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=dnnfyu&label=Profile%20views&color=a855f7&style=for-the-badge" alt="profile views" />
 <img src="https://img.shields.io/github/followers/dnnfyu?style=for-the-badge&logo=github&color=ec4899" alt="followers" />
@@ -15,6 +15,7 @@
 ## 👋 Tentang Aku
 
 - 🎓 Mahasiswa **Multimedia** yang lagi belajar bikin konten digital yang menarik
+- 🌐 **Web Developer**: bikin website yang rapi, responsif, dan enak dilihat
 - 🧊 Eksplorasi desain dan visual 3D di **Blender**
 - 🎬 Belajar editing video dan produksi konten
 - 🎮 Belajar bikin game di **Unity**
@@ -25,6 +26,9 @@
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
 <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox Studio" />
